@@ -1,0 +1,12 @@
+# CSV grandes (NO se suben)
+data/listingsAmsterdam.csv
+data/listingsBarcelona.csv
+data/listingsGrecia.csv
+data/listingsMadrid.csv
+data/listingsMilan.csv
+
+# Cosas típicas
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
